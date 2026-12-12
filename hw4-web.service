@@ -1,0 +1,11 @@
+[Unit]
+Description=HW4 HTTP service
+After=network.target
+
+[Service]
+User=nobody
+ExecStart=/usr/bin/python3 /opt/hw4/server.py
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
